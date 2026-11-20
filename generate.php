@@ -17,7 +17,10 @@
 
 use Cybersalt\Component\CsReleaseManager\Administrator\Helper\KitBuilder;
 
-define('CSRM_KIT_CLI', true);
+PHP_SAPI === 'cli' or exit;
+
+// KitBuilder.php is also part of Release Manager, so it refuses to run outside Joomla.
+define('_JEXEC', 1);
 
 require __DIR__ . '/KitBuilder.php';
 

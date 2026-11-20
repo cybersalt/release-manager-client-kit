@@ -8,7 +8,7 @@
 
 namespace Cybersalt\Component\CsReleaseManager\Administrator\Helper;
 
-defined('_JEXEC') || defined('CSRM_KIT_CLI') or die;
+defined('_JEXEC') or die;
 
 /**
  * Fills the client kit's templates with one extension's values.
