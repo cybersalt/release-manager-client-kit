@@ -107,8 +107,8 @@ $emailBox = static function () use ($account, $text): string {
 
             <?php if ($canManage) : ?>
                 <div class="d-flex flex-wrap gap-2">
-                    <button type="button" class="btn btn-sm btn-outline-primary" data-account-action="refresh"><?php echo $text('REFRESH_BUTTON'); ?></button>
-                    <button type="button" class="btn btn-sm btn-outline-danger" data-account-action="unlink"><?php echo $text('UNLINK_BUTTON'); ?></button>
+                    <button type="button" class="btn btn-sm btn-primary" data-account-action="refresh"><?php echo $text('REFRESH_BUTTON'); ?></button>
+                    <button type="button" class="btn btn-sm btn-danger" data-account-action="unlink"><?php echo $text('UNLINK_BUTTON'); ?></button>
                 </div>
 
                 <?php if ($state !== 'active' && $state !== 'blacklisted') : ?>
